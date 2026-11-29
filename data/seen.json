@@ -14127,5 +14127,19 @@
     "medal": "oro",
     "title": "Pese a las bajas, Argentina le ganó a Bahamas y siente el Mundial 2027 cada vez más cerca: el lujo de Laprovittola en Zárate - Clarin.com",
     "llm_rejected": "Partido futuro o previa; no es un resultado consumado"
+  },
+  "c9ac8c9c6816": {
+    "date": "2026-11-29",
+    "core": [
+      "2026",
+      "antunez",
+      "baja",
+      "irak",
+      "talla",
+      "triplete"
+    ],
+    "medal": "oro",
+    "dup_of": "0d932a3442e2",
+    "title": "Mundial Talla Baja 2026: Argentina le ganó 3-1 a Irak con triplete de Antúnez - Cadena de Radios"
   }
 }
