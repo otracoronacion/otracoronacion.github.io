@@ -14141,5 +14141,123 @@
     "medal": "oro",
     "dup_of": "0d932a3442e2",
     "title": "Mundial Talla Baja 2026: Argentina le ganó 3-1 a Irak con triplete de Antúnez - Cadena de Radios"
+  },
+  "1d63f511e466": {
+    "date": "2026-11-29",
+    "core": [
+      "baja",
+      "paraguay",
+      "talla",
+      "tercera"
+    ],
+    "medal": "oro",
+    "dup_of": "0d932a3442e2",
+    "title": "Paraguay es el campeón del mundo de talla baja: Argentina, tercera - Análisis Digital"
+  },
+  "9582a46d6679": {
+    "date": "2026-11-29",
+    "core": [
+      "circuito",
+      "dubai",
+      "plata",
+      "pumas",
+      "seven"
+    ],
+    "medal": "plata",
+    "title": "Circuito Mundial. Medalla de plata para Los Pumas 7s en el Seven de Dubai - La Voz del Interior",
+    "llm_rejected": "es un circuito profesional semanal, no un campeonato de nivel mundial o continental"
+  },
+  "41b1540fc6ad": {
+    "date": "2026-11-29",
+    "core": [
+      "adentro",
+      "basquet",
+      "canada",
+      "metio"
+    ],
+    "medal": "oro",
+    "title": "Adentro: la Selección Argentina de básquet le ganó a Canadá y se metió en el Mundial - Lmneuquen.com",
+    "llm_rejected": "es una previa o partido futuro (se metió en el Mundial, no lo ganó)"
+  },
+  "5d943e325608": {
+    "date": "2026-11-30",
+    "core": [
+      "basquet",
+      "canada",
+      "vuelve"
+    ],
+    "medal": "oro",
+    "dup_of": "41b1540fc6ad",
+    "title": "Argentina le ganó a Canadá y vuelve al Mundial de básquet - Diario Huarpe"
+  },
+  "953c1ad73f32": {
+    "date": "2026-11-30",
+    "core": [
+      "basquet",
+      "canada",
+      "meterse",
+      "volvio"
+    ],
+    "medal": "oro",
+    "dup_of": "41b1540fc6ad",
+    "title": "Argentina le ganó a Canadá y volvió a meterse en el Mundial de básquet - Del Sur Diario"
+  },
+  "b6e45697208b": {
+    "date": "2026-11-30",
+    "core": [
+      "baja",
+      "bolivia",
+      "podio",
+      "presento",
+      "subio",
+      "talla"
+    ],
+    "medal": "podio",
+    "dup_of": "0d932a3442e2",
+    "title": "Bolivia no se presentó y Argentina se subió al podio en el Mundial de Talla Baja - NewsDigitales"
+  },
+  "b73e77272dc3": {
+    "date": "2026-11-30",
+    "core": [
+      "ausencia",
+      "baja",
+      "bolivia",
+      "bronce",
+      "quedo",
+      "talla"
+    ],
+    "medal": "bronce",
+    "title": "Argentina se quedó con el bronce en el Mundial de Talla Baja tras la ausencia de Bolivia - Uno Entre Rios",
+    "llm_merged": "repite el logro 0d932a3442e2 del 2026-11-24"
+  },
+  "fa8d2e7f1aba": {
+    "date": "2026-11-30",
+    "core": [
+      "baja",
+      "bolivia",
+      "podio",
+      "presentacion",
+      "subio",
+      "talla"
+    ],
+    "medal": "podio",
+    "dup_of": "0d932a3442e2",
+    "title": "Argentina se subió al podio en el Mundial de Talla Baja, ante la no presentación de Bolivia - Diario El Libertador de Corrientes"
+  },
+  "364682fcec61": {
+    "date": "2026-11-30",
+    "core": [
+      "15",
+      "anos",
+      "bronce",
+      "ciencias",
+      "estudiante",
+      "internacional",
+      "obtuvo",
+      "olimpiada",
+      "santiagueno"
+    ],
+    "medal": "bronce",
+    "title": "Orgullo santiagueño: un estudiante de 15 años obtuvo una medalla de bronce en una olimpíada internacional de ciencias - Diario Panorama"
   }
 }
