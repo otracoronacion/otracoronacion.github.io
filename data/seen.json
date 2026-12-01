@@ -14259,5 +14259,51 @@
     ],
     "medal": "bronce",
     "title": "Orgullo santiagueño: un estudiante de 15 años obtuvo una medalla de bronce en una olimpíada internacional de ciencias - Diario Panorama"
+  },
+  "108a30787760": {
+    "date": "2026-11-30",
+    "core": [
+      "baja",
+      "paraguay",
+      "talla",
+      "tercera"
+    ],
+    "medal": "oro",
+    "dup_of": "0d932a3442e2",
+    "title": "Talla baja: Paraguay campeón mundial y Argentina tercera - MisionesOpina"
+  },
+  "09fcde447bbb": {
+    "date": "2026-11-30",
+    "core": [
+      "cabo",
+      "circuito",
+      "ciudad",
+      "lugar",
+      "pumas",
+      "segundo",
+      "seven",
+      "sevens",
+      "viajan"
+    ],
+    "medal": "plata",
+    "title": "Los Pumas sevens viajan a Ciudad del Cabo en el segundo lugar del Circuito Mundial de Seven - Rugby Champagne",
+    "llm_rejected": "es ranking/posición en circuito, no un podio consumado"
+  },
+  "8525699dcaba": {
+    "date": "2026-12-01",
+    "core": [
+      "antunez",
+      "baja",
+      "goleador",
+      "martin",
+      "misionero",
+      "puesto",
+      "quedo",
+      "talla",
+      "tercer"
+    ],
+    "medal": "bronce",
+    "dup_of": "b73e77272dc3",
+    "title": "Con el misionero Martín Antúnez como goleador, Argentina se quedó con el tercer puesto en Mundial de Talla Baja - Diario Noticias De La Calle de Misiones"
   }
 }
