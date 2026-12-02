@@ -14305,5 +14305,31 @@
     "medal": "bronce",
     "dup_of": "b73e77272dc3",
     "title": "Con el misionero Martín Antúnez como goleador, Argentina se quedó con el tercer puesto en Mundial de Talla Baja - Diario Noticias De La Calle de Misiones"
+  },
+  "cb9c1996e840": {
+    "date": "2026-12-01",
+    "core": [
+      "ferioli",
+      "gonzalez",
+      "gonzalo",
+      "jeremias",
+      "mundiales",
+      "raid",
+      "rally",
+      "rinaldi"
+    ],
+    "medal": "oro",
+    "title": "Los argentinos Jeremías González Ferioli y Gonzalo Rinaldi campeones mundiales de Rally Raid - MejorInformado.com"
+  },
+  "bba15998966b": {
+    "date": "2026-12-02",
+    "core": [
+      "country",
+      "cross",
+      "lista"
+    ],
+    "medal": "oro",
+    "title": "Argentina está lista para el Campeonato Sudamericano de Cross Country - Marca Personal Web",
+    "llm_rejected": "Previa de campeonato futuro, no resultado consumado"
   }
 }
