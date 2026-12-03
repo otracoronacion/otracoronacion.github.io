@@ -14331,5 +14331,46 @@
     "medal": "oro",
     "title": "Argentina está lista para el Campeonato Sudamericano de Cross Country - Marca Personal Web",
     "llm_rejected": "Previa de campeonato futuro, no resultado consumado"
+  },
+  "d75118207759": {
+    "date": "2026-12-02",
+    "core": [
+      "basquet",
+      "canada",
+      "jugar",
+      "vuelve"
+    ],
+    "medal": "oro",
+    "title": "Argentina le ganó a Canadá y vuelve a jugar el Mundial de básquet - Rafaela Informa",
+    "llm_rejected": "partido futuro o previa, no resultado final de podio"
+  },
+  "b01afbeb888c": {
+    "date": "2026-12-02",
+    "core": [
+      "ciego",
+      "estamos",
+      "igual",
+      "jitsu",
+      "joven",
+      "rivales",
+      "vencer",
+      "videntes"
+    ],
+    "medal": "oro",
+    "title": "Joven argentino ciego ganó el Mundial de jiu-jitsu tras vencer a rivales videntes: \"Estamos de igual a igual\" - Elonce.com"
+  },
+  "a5b8ed4e1d10": {
+    "date": "2026-12-03",
+    "core": [
+      "casini",
+      "martin",
+      "parabadminton",
+      "podio",
+      "sumo",
+      "villamercedino"
+    ],
+    "medal": "oro",
+    "dup_of": "18a0bd24e77e",
+    "title": "El villamercedino Martín Casini ganó el oro sudamericano de parabádminton y sumó otro podio para Argentina - El Chorrillero"
   }
 }
