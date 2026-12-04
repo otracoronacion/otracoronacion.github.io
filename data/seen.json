@@ -14372,5 +14372,31 @@
     "medal": "oro",
     "dup_of": "18a0bd24e77e",
     "title": "El villamercedino Martín Casini ganó el oro sudamericano de parabádminton y sumó otro podio para Argentina - El Chorrillero"
+  },
+  "21c00a3406f6": {
+    "date": "2026-12-04",
+    "core": [
+      "corona",
+      "fueguina",
+      "futsal",
+      "presencia"
+    ],
+    "medal": "oro",
+    "title": "El futsal se corona campeón mundial con presencia fueguina - El Diario del Fin del Mundo"
+  },
+  "cf6f5481ab62": {
+    "date": "2026-12-04",
+    "core": [
+      "calden",
+      "integra",
+      "padel",
+      "pero",
+      "premios",
+      "represento",
+      "terna"
+    ],
+    "medal": "oro",
+    "title": "Premios Caldén: Representó a la Argentina y fue campeón panamericano, pero no integra la terna de pádel - Pampa Diario",
+    "llm_rejected": "Titular sobre premios/terna, no sobre un logro consumado"
   }
 }
