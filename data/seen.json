@@ -14398,5 +14398,18 @@
     "medal": "oro",
     "title": "Premios Caldén: Representó a la Argentina y fue campeón panamericano, pero no integra la terna de pádel - Pampa Diario",
     "llm_rejected": "Titular sobre premios/terna, no sobre un logro consumado"
+  },
+  "c75bd7f6c400": {
+    "date": "2026-12-04",
+    "core": [
+      "lograron",
+      "misioneros",
+      "mundiales",
+      "podios",
+      "punta"
+    ],
+    "medal": "oro",
+    "title": "Misioneros lograron podios en los Juegos Mundiales de Punta del Este - Primera Edición",
+    "llm_rejected": "Titular vago sin especificar disciplina ni resultado"
   }
 }
