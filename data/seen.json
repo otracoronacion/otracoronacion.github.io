@@ -14411,5 +14411,182 @@
     "medal": "oro",
     "title": "Misioneros lograron podios en los Juegos Mundiales de Punta del Este - Primera Edición",
     "llm_rejected": "Titular vago sin especificar disciplina ni resultado"
+  },
+  "a8cd982ef221": {
+    "date": "2026-12-04",
+    "core": [
+      "12",
+      "conquista",
+      "espectadores",
+      "millones",
+      "tercer"
+    ],
+    "medal": "oro",
+    "title": "Argentina conquista su tercer Mundial ante más de 12,2 millones de espectadores en La 1 de TVE - Cine y Tele",
+    "llm_rejected": "Titular vago sobre cine/televisión, no sobre un logro deportivo"
+  },
+  "9b1e1b1d08e5": {
+    "date": "2026-12-05",
+    "core": [
+      "24",
+      "anos",
+      "corta",
+      "despues",
+      "logro",
+      "pileta"
+    ],
+    "medal": "oro",
+    "title": "Después de 24 años, Argentina logró una medalla en un Mundial de pileta corta - Diario Chaco"
+  },
+  "c032f63de7dd": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "agostina",
+      "anos",
+      "despues",
+      "hein",
+      "logro",
+      "natacion"
+    ],
+    "medal": "oro",
+    "title": "Agostina Hein logró una medalla mundial histórica para la natación argentina después de 20 años - SwimSwam",
+    "llm_merged": "mismo logro que 9b1e1b1d08e5"
+  },
+  "ad80d6472ed3": {
+    "date": "2026-12-05",
+    "core": [
+      "agostina",
+      "beijing",
+      "bronce",
+      "devolvio",
+      "hein",
+      "podio"
+    ],
+    "medal": "bronce",
+    "title": "Agostina Hein hizo historia: ganó el bronce en Beijing y devolvió a Argentina al podio mundial - El Litoral",
+    "llm_merged": "mismo logro que 9b1e1b1d08e5"
+  },
+  "48abb78dd5ea": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "anos",
+      "corta",
+      "hein",
+      "logro",
+      "pileta"
+    ],
+    "medal": "oro",
+    "dup_of": "c032f63de7dd",
+    "title": "Histórico: Hein logró una medalla para Argentina en el Mundial de pileta corta tras 20 años - Diario Mendoza"
+  },
+  "fcfba1ee4fa6": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "agostina",
+      "anos",
+      "bronce",
+      "coloco",
+      "despues",
+      "hein",
+      "logro",
+      "podio"
+    ],
+    "medal": "bronce",
+    "dup_of": "ad80d6472ed3",
+    "title": "Agostina Hein logró el bronce y colocó a la Argentina en el podio mundial después de 20 años - Radiofonica 100.7"
+  },
+  "d0d09d7f2340": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "agostina",
+      "anos",
+      "corta",
+      "hein",
+      "logro",
+      "natacion",
+      "pileta"
+    ],
+    "medal": "oro",
+    "dup_of": "c032f63de7dd",
+    "title": "Agostina Hein, histórica: logró una medalla para la natación argentina en el Mundial de pileta corta tras 20 años - Canal26"
+  },
+  "e449913875e4": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "agostina",
+      "anos",
+      "bronce",
+      "corta",
+      "despues",
+      "hein",
+      "pileta",
+      "podio",
+      "volvio"
+    ],
+    "medal": "bronce",
+    "dup_of": "ad80d6472ed3",
+    "title": "Agostina Hein hizo historia: ganó el bronce en el Mundial de pileta corta y Argentina volvió al podio después de 20 años - Medios AZ"
+  },
+  "39dd35de022b": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "400",
+      "anos",
+      "combinados",
+      "corta",
+      "hein",
+      "logro",
+      "metros",
+      "pileta",
+      "tercera"
+    ],
+    "medal": "oro",
+    "dup_of": "c032f63de7dd",
+    "title": "Hein logró una medalla para Argentina en el Mundial de pileta corta tras 20 años: tercera en los 400 metros combinados - Contexto Tucumán"
+  },
+  "1fc87291887d": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "400",
+      "agostina",
+      "anos",
+      "combinados",
+      "corta",
+      "hein",
+      "logro",
+      "metros",
+      "pileta",
+      "tercera",
+      "termino"
+    ],
+    "medal": "oro",
+    "dup_of": "c032f63de7dd",
+    "title": "Agostina Hein logró una medalla para Argentina en el Mundial de pileta corta tras 20 años: terminó tercera en los 400 metros combinados - TN"
+  },
+  "1bc454ae4392": {
+    "date": "2026-12-05",
+    "core": [
+      "20",
+      "400",
+      "anos",
+      "combinados",
+      "corta",
+      "hein",
+      "logro",
+      "metros",
+      "pileta",
+      "tercera",
+      "termino"
+    ],
+    "medal": "oro",
+    "dup_of": "c032f63de7dd",
+    "title": "Hein logró una medalla para Argentina en el Mundial de pileta corta tras 20 años: terminó tercera en 400 metros combinados - Contexto Tucumán"
   }
 }
