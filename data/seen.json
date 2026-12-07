@@ -14588,5 +14588,71 @@
     "medal": "oro",
     "dup_of": "c032f63de7dd",
     "title": "Hein logró una medalla para Argentina en el Mundial de pileta corta tras 20 años: terminó tercera en 400 metros combinados - Contexto Tucumán"
+  },
+  "0b8e1040887d": {
+    "date": "2026-12-06",
+    "core": [
+      "13",
+      "duenos",
+      "pumas"
+    ],
+    "medal": "oro",
+    "title": "Los Pumas 7s hicieron historia: campeones y dueños del 13° título mundial - La Unión Digital"
+  },
+  "b3e998ea3564": {
+    "date": "2026-12-06",
+    "core": [
+      "cabo",
+      "circuito",
+      "ciudad",
+      "lideran",
+      "pumas",
+      "rugby"
+    ],
+    "medal": "oro",
+    "title": "Los Pumas 7s se consagraron en Ciudad del Cabo y lideran el Circuito Mundial de Rugby - Cadena 3 Argentina",
+    "llm_merged": "mismo logro que 0b8e1040887d"
+  },
+  "e61ad0038405": {
+    "date": "2026-12-06",
+    "core": [
+      "20",
+      "country",
+      "cross",
+      "paraguay",
+      "tucumana",
+      "valentina",
+      "velardez"
+    ],
+    "medal": "oro",
+    "title": "La tucumana Valentina Velárdez se consagró campeona sudamericana U-20 de cross country en Paraguay - La Gaceta"
+  },
+  "c137003dbc1f": {
+    "date": "2026-12-06",
+    "core": [
+      "cabo",
+      "circuito",
+      "ciudad",
+      "conquisto",
+      "lidera",
+      "pumas"
+    ],
+    "medal": "oro",
+    "dup_of": "b3e998ea3564",
+    "title": "Los Pumas 7s, campeones en Ciudad del Cabo: Argentina conquistó el oro y lidera el Circuito Mundial - Cordoba XV"
+  },
+  "8d4b473d2080": {
+    "date": "2026-12-07",
+    "core": [
+      "cabo",
+      "circuito",
+      "ciudad",
+      "conquistaron",
+      "lideres",
+      "pumas"
+    ],
+    "medal": "oro",
+    "dup_of": "b3e998ea3564",
+    "title": "Los Pumas 7s conquistaron Ciudad del Cabo y son líderes del Circuito Mundial - Radio Rafaela"
   }
 }
