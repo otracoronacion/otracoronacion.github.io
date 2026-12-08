@@ -14654,5 +14654,18 @@
     "medal": "oro",
     "dup_of": "b3e998ea3564",
     "title": "Los Pumas 7s conquistaron Ciudad del Cabo y son líderes del Circuito Mundial - Radio Rafaela"
+  },
+  "1aebd90babd4": {
+    "date": "2026-12-07",
+    "core": [
+      "jesusmariense",
+      "jorge",
+      "padel",
+      "perez",
+      "poroto"
+    ],
+    "medal": "oro",
+    "title": "Padel: Jorge “Poroto” Pérez, el jesusmariense que se consagró campeón panamericano con Argentina - Radio Jesús María",
+    "llm_merged": "repite el logro 481ce092978d del 2026-11-18"
   }
 }
