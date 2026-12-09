@@ -14667,5 +14667,57 @@
     "medal": "oro",
     "title": "Padel: Jorge “Poroto” Pérez, el jesusmariense que se consagró campeón panamericano con Argentina - Radio Jesús María",
     "llm_merged": "repite el logro 481ce092978d del 2026-11-18"
+  },
+  "76921cf74076": {
+    "date": "2026-12-08",
+    "core": [
+      "18",
+      "anos",
+      "jujeno",
+      "taekwon",
+      "tiene"
+    ],
+    "medal": "oro",
+    "title": "Es jujeño, tiene 18 años y ya es campeón panamericano de taekwon-do ITF - Vía País"
+  },
+  "a320e570e5c1": {
+    "date": "2026-12-09",
+    "core": [
+      "quieren",
+      "river",
+      "tener"
+    ],
+    "medal": "oro",
+    "title": "El campeón de América con la Selección Argentina que quieren tener en River - El Crack Deportivo",
+    "llm_rejected": "Declaración/reacción posterior, sin especificar logro"
+  },
+  "a7048b984c17": {
+    "date": "2026-12-09",
+    "core": [
+      "12",
+      "anos",
+      "bronce",
+      "judo",
+      "tucumano"
+    ],
+    "medal": "bronce",
+    "title": "Un tucumano de 12 años ganó una medalla de bronce para Argentina en el Panamericano de Judo - Tucuman Digital"
+  },
+  "ec558b8a58a2": {
+    "date": "2026-12-09",
+    "core": [
+      "20",
+      "agostina",
+      "anos",
+      "beijing",
+      "bronce",
+      "devolvio",
+      "hein",
+      "natacion",
+      "podio"
+    ],
+    "medal": "bronce",
+    "dup_of": "ad80d6472ed3",
+    "title": "Agostina Hein hizo historia: ganó el bronce en Beijing y devolvió a la natación argentina al podio mundial tras 20 años - Radio y Televisión Riojana"
   }
 }
