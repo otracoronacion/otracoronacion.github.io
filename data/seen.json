@@ -14719,5 +14719,30 @@
     "medal": "bronce",
     "dup_of": "ad80d6472ed3",
     "title": "Agostina Hein hizo historia: ganó el bronce en Beijing y devolvió a la natación argentina al podio mundial tras 20 años - Radio y Televisión Riojana"
+  },
+  "f2c7c43c7003": {
+    "date": "2026-12-09",
+    "core": [
+      "benjamin",
+      "logro",
+      "pasaje",
+      "peralta",
+      "yamaha"
+    ],
+    "medal": "oro",
+    "title": "Un Argentino al Mundial: Benjamín Peralta logró el pasaje al World Cup Yamaha R7 - DeporTV",
+    "llm_rejected": "Clasificación/pasaje futuro, no logro consumado"
+  },
+  "e37acce52eb8": {
+    "date": "2026-12-09",
+    "core": [
+      "beach",
+      "demian",
+      "goni",
+      "handball",
+      "peru"
+    ],
+    "medal": "oro",
+    "title": "Demián Goñi se consagró campeón sudamericano con la Selección Argentina de beach handball en Perú - Necochea Digital"
   }
 }
