@@ -14757,5 +14757,43 @@
     "medal": "oro",
     "dup_of": "e37acce52eb8",
     "title": "El mendocino Lucas Sossich se consagró bicampeón sudamericano de beach handball con la Selección Argentina - Sitio Andino"
+  },
+  "40dc35994c55": {
+    "date": "2026-12-11",
+    "core": [
+      "2027",
+      "compartira",
+      "femenino",
+      "grupo",
+      "ultima"
+    ],
+    "medal": "oro",
+    "title": "Mundial femenino 2027: la Selección Argentina compartirá grupo con la última campeona del mundo - Diario Río Negro",
+    "llm_rejected": "previa de torneo futuro"
+  },
+  "2d53cbebe0cd": {
+    "date": "2026-12-11",
+    "core": [
+      "100",
+      "chubutense",
+      "conesa",
+      "ecuador",
+      "metros",
+      "olivia"
+    ],
+    "medal": "plata",
+    "title": "Orgullo chubutense en Ecuador: Olivia Conesa se consagró subcampeona sudamericana U18 en los 100 metros - abcdiario.com.ar"
+  },
+  "b3bac5d551c1": {
+    "date": "2026-12-12",
+    "core": [
+      "canada",
+      "distincion",
+      "elegido",
+      "recibio",
+      "toro"
+    ],
+    "medal": "oro",
+    "title": "Un toro argentino fue elegido campeón mundial y recibió su distinción en Canadá - Conexión 7400"
   }
 }
