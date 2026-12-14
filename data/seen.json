@@ -14822,5 +14822,64 @@
     ],
     "medal": "oro",
     "title": "¡Logró la hazaña! Argentina venció a México en la final y se coronó campeón de la Freestyle World Cup 2026"
+  },
+  "4c23ac569594": {
+    "date": "2026-12-13",
+    "core": [
+      "emocion",
+      "lagrimas",
+      "penarol",
+      "pezzella"
+    ],
+    "medal": "oro",
+    "title": "Las lágrimas de Pezzella con Peñarol y la emoción de los campeones del mundo en Argentina - la diaria",
+    "llm_rejected": "Declaración/reacción posterior a un logro, no el hecho consumado"
+  },
+  "6ffdcb381b69": {
+    "date": "2026-12-13",
+    "core": [
+      "edicion",
+      "freestyle",
+      "mexico"
+    ],
+    "medal": "oro",
+    "dup_of": "6588aaa434ca",
+    "title": "Campeones del mundo: Argentina venció a México en la final y se consagró campeón de la primera edición de la Freestyle World Cup - En Agenda"
+  },
+  "f36b94f50245": {
+    "date": "2026-12-14",
+    "core": [
+      "camino",
+      "freestyle"
+    ],
+    "medal": "oro",
+    "title": "Argentina campeona mundial de freestyle: el camino al título - Opinando San Nicolás",
+    "llm_rejected": "Repetición del logro ya publicado (Freestyle World Cup 2026)"
+  },
+  "b63fff8621e3": {
+    "date": "2026-12-14",
+    "core": [
+      "augsburger",
+      "conquisto",
+      "maestros",
+      "misionero",
+      "padel"
+    ],
+    "medal": "oro",
+    "title": "Leo Augsburger hizo historia: el misionero conquistó el título de Maestros del pádel mundial - Perfil"
+  },
+  "d9edfba16597": {
+    "date": "2026-12-14",
+    "core": [
+      "bretana",
+      "despedida",
+      "gran",
+      "ideal",
+      "leonas",
+      "puntaje"
+    ],
+    "medal": "oro",
+    "title": "Las Leonas: nuevo triunfo ante Gran Bretaña, puntaje ideal y la despedida de dos campeonas del mundo - Filo News",
+    "llm_rejected": "Declaración/reacción posterior, no el hecho consumado del logro"
   }
 }
