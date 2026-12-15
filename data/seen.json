@@ -14881,5 +14881,57 @@
     "medal": "oro",
     "title": "Las Leonas: nuevo triunfo ante Gran Bretaña, puntaje ideal y la despedida de dos campeonas del mundo - Filo News",
     "llm_rejected": "Declaración/reacción posterior, no el hecho consumado del logro"
+  },
+  "58d305235b09": {
+    "date": "2026-12-12",
+    "core": [
+      "austral",
+      "chubutense",
+      "conesa",
+      "ecuador",
+      "olivia",
+      "patria"
+    ],
+    "medal": "plata",
+    "dup_of": "2d53cbebe0cd",
+    "title": "La chubutense Olivia Conesa se consagró subcampeona sudamericana U18, en Ecuador - Patria Austral - Howl.Link"
+  },
+  "3029c38f0b3e": {
+    "date": "2026-12-14",
+    "core": [
+      "2026",
+      "cabana",
+      "chubutense",
+      "hereford",
+      "maron",
+      "toro"
+    ],
+    "medal": "oro",
+    "title": "Orgullo chubutense: un toro de Cabaña San Marón se consagró Campeón del Mundo Hereford 2026 - EQSnotas",
+    "llm_merged": "repite el logro b3bac5d551c1 del 2026-12-12"
+  },
+  "20756175a1be": {
+    "date": "2026-12-14",
+    "core": [
+      "2026",
+      "conquista",
+      "freestyle",
+      "hacen",
+      "larrix",
+      "mecha",
+      "stuart"
+    ],
+    "medal": "oro",
+    "dup_of": "6588aaa434ca",
+    "title": "¡Argentina conquista la Freestyle World Cup 2026! Stuart, Mecha y Larrix hacen historia en el rap - Récord"
+  },
+  "351173da995a": {
+    "date": "2026-12-15",
+    "core": [
+      "freestyle"
+    ],
+    "medal": "oro",
+    "title": "Argentina Campeona del Mundo en la Freestyle World Cup - Billboard Argentina",
+    "llm_rejected": "Titular vago sin detalles; repite logro ya publicado el 2026-12-12"
   }
 }
