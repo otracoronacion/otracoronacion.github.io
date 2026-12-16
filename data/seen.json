@@ -14933,5 +14933,116 @@
     "medal": "oro",
     "title": "Argentina Campeona del Mundo en la Freestyle World Cup - Billboard Argentina",
     "llm_rejected": "Titular vago sin detalles; repite logro ya publicado el 2026-12-12"
+  },
+  "dbc2582de283": {
+    "date": "2026-12-15",
+    "core": [],
+    "medal": "oro",
+    "title": "Título: Argentina campeona mundial de la FMS - Enfant Terrible",
+    "llm_merged": "repite el logro 6588aaa434ca del 2026-12-12"
+  },
+  "2ecb439def50": {
+    "date": "2026-12-15",
+    "core": [
+      "14",
+      "atletismo",
+      "cuenca",
+      "medallas"
+    ],
+    "medal": "oro",
+    "title": "Atletismo: Argentina ganó 14 medallas en el Sudamericano U18 de Cuenca - DeporTV"
+  },
+  "cf76fa78ca17": {
+    "date": "2026-12-15",
+    "core": [
+      "despidieron",
+      "leonas",
+      "ortiz",
+      "pali",
+      "sauze",
+      "vicky"
+    ],
+    "medal": "oro",
+    "title": "Vicky Sauze y Pali Ortiz, dos campeonas del mundo que se despidieron de Las Leonas - DeporTV",
+    "llm_rejected": "Declaración/reacción posterior a logro, no noticia de coronación"
+  },
+  "6d86be45863e": {
+    "date": "2026-12-15",
+    "core": [
+      "clase",
+      "hereford",
+      "tiene",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "\"Tiene clase mundial\": por primera vez un toro Hereford argentino se consagró campeón del mundo - Clarin.com"
+  },
+  "85de903ecf71": {
+    "date": "2026-12-15",
+    "core": [
+      "braford",
+      "competition",
+      "conquisto",
+      "gran",
+      "raza",
+      "word"
+    ],
+    "medal": "oro",
+    "title": "Argentina conquistó el título de Gran Campeón Mundial Braford en el Champion of the Word Competition de la raza - Argentina.gob.ar",
+    "llm_merged": "repite el logro b3bac5d551c1 del 2026-12-12"
+  },
+  "2fc6a439e512": {
+    "date": "2026-12-15",
+    "core": [
+      "cordobeses",
+      "freestyle",
+      "larrix",
+      "mecha",
+      "mexico"
+    ],
+    "medal": "oro",
+    "dup_of": "6588aaa434ca",
+    "title": "Histórico. Argentina, Campeón del Mundo en freestyle: con los cordobeses Mecha y Larrix, venció a México en la final - La Voz del Interior"
+  },
+  "65d038caf920": {
+    "date": "2026-12-15",
+    "core": [
+      "compartira",
+      "freestyle",
+      "larrix",
+      "mecha",
+      "premio",
+      "rivales",
+      "stuart"
+    ],
+    "medal": "oro",
+    "title": "Argentina ganó el campeonato mundial de Freestyle y compartirá el premio con los rivales: Así fue la final que consagró a Larrix, Stuart y Mecha - Gente de Salta",
+    "llm_merged": "repite el logro 6588aaa434ca del 2026-12-12"
+  },
+  "37974bb0bfc9": {
+    "date": "2026-12-16",
+    "core": [
+      "chubutense",
+      "tango",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "Tango, el toro chubutense que se consagró campeón del mundo - Diario Jornada"
+  },
+  "cabdfd1b7593": {
+    "date": "2026-12-16",
+    "core": [
+      "bovina",
+      "braford",
+      "genetica",
+      "norte",
+      "santafesino",
+      "toro"
+    ],
+    "medal": "oro",
+    "title": "Un toro Braford del norte santafesino se consagró campeón del mundo en genética bovina - Diario 3",
+    "llm_merged": "repite el logro b3bac5d551c1 del 2026-12-12"
   }
 }
