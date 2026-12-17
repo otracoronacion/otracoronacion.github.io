@@ -15044,5 +15044,94 @@
     "medal": "oro",
     "title": "Un toro Braford del norte santafesino se consagró campeón del mundo en genética bovina - Diario 3",
     "llm_merged": "repite el logro b3bac5d551c1 del 2026-12-12"
+  },
+  "074925a48188": {
+    "date": "2026-12-15",
+    "core": [
+      "compartira",
+      "freestyle",
+      "premio",
+      "rivales"
+    ],
+    "medal": "oro",
+    "dup_of": "65d038caf920",
+    "title": "Argentina ganó el campeonato mundial de Freestyle y compartirá el premio con los rivales - Gente de Salta"
+  },
+  "9817fe8de43e": {
+    "date": "2026-12-16",
+    "core": [
+      "laila",
+      "model",
+      "open",
+      "overall",
+      "ribovics",
+      "saltena"
+    ],
+    "medal": "oro",
+    "title": "La salteña Laila Ribovics es campeona mundial Overall FIT Model Open - Salta Soy",
+    "llm_rejected": "Disciplina de entretenimiento/modelaje, no campeonato deportivo o de competencia verificable"
+  },
+  "bd0d1afaa7e3": {
+    "date": "2026-12-16",
+    "core": [
+      "braford",
+      "obtuvo",
+      "reproductor"
+    ],
+    "medal": "oro",
+    "title": "Un reproductor Braford argentino obtuvo el campeonato mundial - Periódico MOTIVAR"
+  },
+  "dfe4a7635057": {
+    "date": "2026-12-16",
+    "core": [
+      "chubut",
+      "convirtio",
+      "hereford",
+      "nacio",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "Nació en Chubut y se convirtió en el primer toro Hereford argentino campeón del mundo - El Valle Online"
+  },
+  "a62ac98ee431": {
+    "date": "2026-12-16",
+    "core": [
+      "braford",
+      "cabana",
+      "conquisto",
+      "gran",
+      "santafesina",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "Argentina conquistó el título de Gran Campeón Mundial Braford con el toro de una cabaña santafesina - TodoAgro"
+  },
+  "2ab3630209df": {
+    "date": "2026-12-16",
+    "core": [
+      "hereford",
+      "sarmiento",
+      "tango",
+      "techo",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "De Sarmiento al techo del mundo: Tango es el primer toro Hereford argentino campeón mundial - Argentar Noticias"
+  },
+  "d348fbd5c87b": {
+    "date": "2026-12-16",
+    "core": [
+      "46",
+      "anos",
+      "empezo",
+      "entrenar",
+      "rusia"
+    ],
+    "medal": "oro",
+    "title": "Empezó a entrenar a los 46 años y hoy es campeón mundial: el argentino que hizo historia en Rusia - Radio Rafaela",
+    "llm_rejected": "Titular vago sin especificar disciplina ni competencia; no se puede verificar el logro"
   }
 }
