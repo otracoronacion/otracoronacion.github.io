@@ -15133,5 +15133,146 @@
     "medal": "oro",
     "title": "Empezó a entrenar a los 46 años y hoy es campeón mundial: el argentino que hizo historia en Rusia - Radio Rafaela",
     "llm_rejected": "Titular vago sin especificar disciplina ni competencia; no se puede verificar el logro"
+  },
+  "d78b6b6b22d7": {
+    "date": "2026-12-15",
+    "core": [
+      "ideal",
+      "league",
+      "leonas",
+      "lideran",
+      "puntaje",
+      "viene"
+    ],
+    "medal": "oro",
+    "title": "Las Leonas lideran con puntaje ideal: lo que viene en la Pro League para las campeonas del mundo - Diario UNO",
+    "llm_rejected": "Liga profesional nacional, no campeonato mundial/continental"
+  },
+  "f1de309d2107": {
+    "date": "2026-12-16",
+    "core": [
+      "2026",
+      "braford"
+    ],
+    "medal": "oro",
+    "title": "Argentina se consagró campeona mundial Braford 2026 - Campo Directo",
+    "llm_merged": "repite el logro bd0d1afaa7e3 del 2026-12-16"
+  },
+  "17553968e0eb": {
+    "date": "2026-12-17",
+    "core": [
+      "2026",
+      "braford",
+      "gran"
+    ],
+    "medal": "oro",
+    "dup_of": "85de903ecf71",
+    "title": "Argentina ganó el Gran Campeón Mundial Braford 2026 - R2820"
+  },
+  "3e15790249b3": {
+    "date": "2026-12-17",
+    "core": [
+      "hereford",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "Un toro Hereford argentino también es campeón mundial - Periódico MOTIVAR"
+  },
+  "193e74d8f27c": {
+    "date": "2026-12-17",
+    "core": [
+      "bradford",
+      "genetica",
+      "maximo",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "cabdfd1b7593",
+    "title": "Genética argentina al maximo: un toro bradford es campeón mundial - Agroempresario"
+  },
+  "3d384817b0c0": {
+    "date": "2026-12-17",
+    "core": [
+      "brangus",
+      "toro",
+      "tres"
+    ],
+    "medal": "oro",
+    "title": "No hay dos sin tres: también un toro Brangus argentino es campeón mundial - Infocampo"
+  },
+  "c0d4943d5f36": {
+    "date": "2026-12-17",
+    "core": [
+      "hereford",
+      "tango",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "Tango, el toro Hereford argentino que se coronó campeón del mundo por primera vez - TN"
+  },
+  "c11d598e8a2c": {
+    "date": "2026-12-17",
+    "core": [
+      "aires",
+      "buenos",
+      "convierte",
+      "explota",
+      "montiel",
+      "penal"
+    ],
+    "medal": "oro",
+    "title": "Montiel convierte su penal, Argentina es campeón del Mundial y explota Buenos Aires - Olé",
+    "llm_rejected": "Fútbol: torneo de clubes (Libertadores/Recopa equivalente), no selección nacional en mundial"
+  },
+  "75d27d34725f": {
+    "date": "2026-12-17",
+    "core": [
+      "alvaro",
+      "brasil",
+      "fueguino",
+      "miranda"
+    ],
+    "medal": "oro",
+    "title": "Orgullo fueguino: Álvaro Miranda se consagró campeón sudamericano en Brasil - Critica Sur"
+  },
+  "bc0408818207": {
+    "date": "2026-12-17",
+    "core": [
+      "carlospacense",
+      "companeros",
+      "maturin",
+      "mecha"
+    ],
+    "medal": "oro",
+    "title": "Orgullo carlospacense: Mecha Maturín se coronó campeón del mundo con sus compañeros de Argentina - Carlos Paz Vivo",
+    "llm_rejected": "Titular vago sin disciplina clara; 'Mecha Maturín' sin contexto de competencia específica"
+  },
+  "b994d593af0e": {
+    "date": "2026-12-17",
+    "core": [
+      "2026",
+      "bovina",
+      "braford",
+      "cima",
+      "genetica",
+      "gran",
+      "santafesino",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3029c38f0b3e",
+    "title": "Argentina en la cima de la genética bovina: un toro santafesino se consagró Gran Campeón Mundial Braford 2026 - Ruralnet"
+  },
+  "45b6c2a8249c": {
+    "date": "2026-12-18",
+    "core": [
+      "brangus",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "3d384817b0c0",
+    "title": "Un toro Brangus argentino es campeón mundial - La Reforma, General Pico"
   }
 }
