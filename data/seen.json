@@ -15274,5 +15274,47 @@
     "medal": "oro",
     "dup_of": "3d384817b0c0",
     "title": "Un toro Brangus argentino es campeón mundial - La Reforma, General Pico"
+  },
+  "5e64b4a436d4": {
+    "date": "2026-12-18",
+    "core": [
+      "brangus",
+      "cabana",
+      "doble",
+      "logro",
+      "podio"
+    ],
+    "medal": "oro",
+    "title": "Brangus: una cabaña argentina logró un doble podio mundial - Ruralnet",
+    "llm_merged": "repite el logro 3d384817b0c0 del 2026-12-17"
+  },
+  "83f3f23f910d": {
+    "date": "2026-12-18",
+    "core": [
+      "anos",
+      "conmemora",
+      "cuatro",
+      "haber",
+      "nostalgia",
+      "sido"
+    ],
+    "medal": "oro",
+    "title": "Con nostalgia, Argentina conmemora cuatro años de haber sido campeones del mundo - Excélsior",
+    "llm_rejected": "Conmemoración de logro pasado, no hecho consumado actual"
+  },
+  "778095e6abf4": {
+    "date": "2026-12-18",
+    "core": [
+      "bilardo",
+      "burruchaga",
+      "carlos",
+      "entrerriano",
+      "jorge",
+      "otros",
+      "visitaron"
+    ],
+    "medal": "oro",
+    "title": "El entrerriano Jorge Burruchaga y otros campeones del mundo visitaron a Carlos Bilardo - Análisis Digital",
+    "llm_rejected": "Nota sobre visita/encuentro, no informa logro deportivo actual"
   }
 }
