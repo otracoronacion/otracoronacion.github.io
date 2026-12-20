@@ -15316,5 +15316,37 @@
     "medal": "oro",
     "title": "El entrerriano Jorge Burruchaga y otros campeones del mundo visitaron a Carlos Bilardo - Análisis Digital",
     "llm_rejected": "Nota sobre visita/encuentro, no informa logro deportivo actual"
+  },
+  "19fad3ca1c9b": {
+    "date": "2026-12-19",
+    "core": [
+      "powerlifting"
+    ],
+    "medal": "oro",
+    "title": "Un argentino se consagró campeón del mundo de powerlifting - Diario Norte"
+  },
+  "b6bea2f13944": {
+    "date": "2026-12-19",
+    "core": [
+      "coleccion",
+      "conquisto",
+      "interminable",
+      "sumo",
+      "trofeo",
+      "verdugo"
+    ],
+    "medal": "oro",
+    "title": "Fue verdugo de la Selección Argentina en la Copa del Mundo, conquistó la MLS y sumó un nuevo trofeo a su interminable colección - El Gráfico",
+    "llm_rejected": "titular sobre jugador extranjero, no logro argentino"
+  },
+  "a8dc9c58eb32": {
+    "date": "2026-12-20",
+    "core": [
+      "abanderada",
+      "angus",
+      "vaca"
+    ],
+    "medal": "oro",
+    "title": "“Abanderada”, la vaca Angus argentina que se consagró campeona mundial - diariolavanguardia.com"
   }
 }
