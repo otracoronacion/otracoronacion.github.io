@@ -15348,5 +15348,26 @@
     ],
     "medal": "oro",
     "title": "“Abanderada”, la vaca Angus argentina que se consagró campeona mundial - diariolavanguardia.com"
+  },
+  "1a8b0366b1f8": {
+    "date": "2026-12-20",
+    "core": [
+      "brasil",
+      "padel"
+    ],
+    "medal": "oro",
+    "title": "Argentina venció a Brasil y se consagró bicampeona de la Copa América de pádel - El Diario de Carlos Paz",
+    "llm_rejected": "Copa América de pádel es torneo de SELECCIONES pero no es nivel CONTINENTAL reconocido (no es Panamericano ni Sudamericano oficial)"
+  },
+  "8529b55ca1bc": {
+    "date": "2026-12-20",
+    "core": [
+      "clubes",
+      "loser",
+      "sole"
+    ],
+    "medal": "oro",
+    "title": "Los argentinos Loser y Solé son bicampeones en el Mundial de Clubes - Diario La Capital de Mar del Plata",
+    "llm_rejected": "Mundial de Clubes, no de selecciones nacionales"
   }
 }
