@@ -15369,5 +15369,45 @@
     "medal": "oro",
     "title": "Los argentinos Loser y Solé son bicampeones en el Mundial de Clubes - Diario La Capital de Mar del Plata",
     "llm_rejected": "Mundial de Clubes, no de selecciones nacionales"
+  },
+  "5799d1628158": {
+    "date": "2026-12-19",
+    "core": [
+      "belen",
+      "mosca",
+      "padel"
+    ],
+    "medal": "oro",
+    "title": "Pádel: Belén Mosca, bicampeona de América con Argentina - Diario UNO Arrecifes",
+    "llm_merged": "repite el logro b942514f9197 del 2026-11-14"
+  },
+  "7c4a393a9a44": {
+    "date": "2026-12-20",
+    "core": [
+      "albiceleste",
+      "clubes",
+      "loser",
+      "perugia",
+      "reinar",
+      "sello",
+      "sole",
+      "volvio"
+    ],
+    "medal": "oro",
+    "title": "¡Bicampeones del mundo con sello albiceleste! El Perugia de Loser y Solé volvió a reinar en el Mundial de Clubes - Doble Amarilla",
+    "llm_rejected": "Torneo de clubes, no de selecciones nacionales"
+  },
+  "f6c546f434d9": {
+    "date": "2026-12-22",
+    "core": [
+      "bianco",
+      "carlos",
+      "latina",
+      "reduccion",
+      "salarios"
+    ],
+    "medal": "oro",
+    "title": "Carlos Bianco: «Argentina es campeón de América Latina en reducción de salarios» - EL FUERTE DIARIO",
+    "llm_rejected": "Declaración política, no logro deportivo"
   }
 }
