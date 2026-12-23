@@ -15409,5 +15409,79 @@
     "medal": "oro",
     "title": "Carlos Bianco: «Argentina es campeón de América Latina en reducción de salarios» - EL FUERTE DIARIO",
     "llm_rejected": "Declaración política, no logro deportivo"
+  },
+  "0fdc98cd7856": {
+    "date": "2026-12-22",
+    "core": [
+      "2026",
+      "cracks",
+      "figuras",
+      "retiraron",
+      "todas"
+    ],
+    "medal": "oro",
+    "title": "Campeones del mundo, cracks argentinos y más: todas las figuras que se retiraron en 2026 :: Olé - Olé",
+    "llm_rejected": "Nota retrospectiva sobre retiros, no informa logro consumado"
+  },
+  "1407416721e5": {
+    "date": "2026-12-22",
+    "core": [
+      "2026",
+      "cracks",
+      "figuras",
+      "retiraron",
+      "senal",
+      "todas"
+    ],
+    "medal": "oro",
+    "dup_of": "0fdc98cd7856",
+    "title": "Campeones del mundo, cracks argentinos y más: todas las figuras que se retiraron en 2026 - La Señal FM - 97.7"
+  },
+  "704be81b8f17": {
+    "date": "2026-12-22",
+    "core": [
+      "aove",
+      "castellani",
+      "elegir",
+      "espana",
+      "jurado",
+      "leonardo",
+      "mendocino",
+      "sera"
+    ],
+    "medal": "oro",
+    "title": "El mendocino Leonardo Castellani será jurado para elegir al campeón del mundo del AOVE en España - enolife.com.ar",
+    "llm_rejected": "Castellani será jurado, no obtuvo campeonato"
+  },
+  "d0d4dbda42fb": {
+    "date": "2026-12-22",
+    "core": [
+      "16",
+      "anos",
+      "boxeo",
+      "conquisto",
+      "nacional",
+      "ortiz",
+      "salvador",
+      "tiene",
+      "tuerto",
+      "venado"
+    ],
+    "medal": "oro",
+    "title": "Venado Tuerto tiene un nuevo campeón argentino: Salvador Ortiz conquistó el título nacional de boxeo a los 16 años - Radio Rafaela",
+    "llm_rejected": "Campeonato nacional argentino, no mundial ni continental"
+  },
+  "2bd3a6a3d279": {
+    "date": "2026-12-23",
+    "core": [
+      "amargo",
+      "caito",
+      "hector",
+      "tango",
+      "toros",
+      "tres"
+    ],
+    "medal": "oro",
+    "title": "Tres toros argentinos campeones del mundo: Tango, Don Héctor y Amargo Caíto - Agroempresario"
   }
 }
