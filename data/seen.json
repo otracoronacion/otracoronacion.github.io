@@ -15483,5 +15483,45 @@
     ],
     "medal": "oro",
     "title": "Tres toros argentinos campeones del mundo: Tango, Don Héctor y Amargo Caíto - Agroempresario"
+  },
+  "d9d6cb8f6592": {
+    "date": "2026-12-23",
+    "core": [
+      "12",
+      "carrera",
+      "conquistaron",
+      "dakar",
+      "dura",
+      "rally",
+      "siete",
+      "titulos"
+    ],
+    "medal": "oro",
+    "title": "Rally Dakar: los siete argentinos que conquistaron 12 títulos en la carrera más dura del mundo - Sitio Andino",
+    "llm_rejected": "Rally Dakar es circuito profesional semanal, no campeonato único"
+  },
+  "9227cf6b105b": {
+    "date": "2026-12-23",
+    "core": [
+      "ballet",
+      "cecilia",
+      "consagrarse",
+      "presento",
+      "santa",
+      "teatro"
+    ],
+    "medal": "oro",
+    "title": "El Ballet Santa Cecilia se presentó en el Teatro Argentino tras consagrarse campeón sudamericano - HoyMercedes"
+  },
+  "90996b5b1610": {
+    "date": "2026-12-24",
+    "core": [
+      "concordia",
+      "deportista",
+      "joven",
+      "padel"
+    ],
+    "medal": "oro",
+    "title": "Un joven deportista de Concordia se consagró bicampeón de la América Pádel Cup con Argentina - Despertar Entrerriano"
   }
 }
