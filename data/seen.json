@@ -15523,5 +15523,64 @@
     ],
     "medal": "oro",
     "title": "Un joven deportista de Concordia se consagró bicampeón de la América Pádel Cup con Argentina - Despertar Entrerriano"
+  },
+  "68da50e2cf63": {
+    "date": "2026-12-25",
+    "core": [
+      "navidad"
+    ],
+    "medal": "oro",
+    "title": "La Navidad en que Argentina ganó la Copa América - jadwallive.com",
+    "llm_rejected": "Titular vago sin disciplina ni contexto; parece referirse a un evento histórico pasado, no a un hecho de hoy"
+  },
+  "8d299496f9ec": {
+    "date": "2026-12-25",
+    "core": [
+      "ayuda",
+      "boca",
+      "navidad"
+    ],
+    "medal": "oro",
+    "dup_of": "68da50e2cf63",
+    "title": "El día que la Selección Argentina ganó la Copa América en Navidad con ayuda de Boca - qpasó"
+  },
+  "aa0c09e8403e": {
+    "date": "2026-12-25",
+    "core": [
+      "fueron",
+      "juntos",
+      "navidad",
+      "pasaron",
+      "quienes"
+    ],
+    "medal": "oro",
+    "title": "Selección argentina: quiénes fueron los 4 campeones del mundo que pasaron la Navidad juntos - MDZ Online",
+    "llm_rejected": "Declaración/reacción sobre un logro pasado, no noticia de un hecho consumado hoy"
+  },
+  "262a2729c749": {
+    "date": "2026-12-25",
+    "core": [
+      "brasil",
+      "escandalo",
+      "medio",
+      "navidad"
+    ],
+    "medal": "oro",
+    "title": "El día que Argentina se consagró campeona de América en Navidad, en medio de un escándalo ante Brasil - El Gráfico",
+    "llm_rejected": "Referencia a evento histórico; titular sensacionalista sobre un escándalo, no sobre el logro deportivo en sí"
+  },
+  "4960890b5004": {
+    "date": "2026-12-26",
+    "core": [
+      "elegidos",
+      "fueron",
+      "genetica",
+      "nacionales",
+      "toros",
+      "tres"
+    ],
+    "medal": "oro",
+    "dup_of": "2bd3a6a3d279",
+    "title": "Genética argentina: tres toros nacionales fueron elegidos campeones del mundo - Agroempresario"
   }
 }
