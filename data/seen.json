@@ -15598,5 +15598,33 @@
     "medal": "oro",
     "title": "Horneo keep close watch on Robledo ahead of World Championship with Argentina - todoalicante.es",
     "llm_rejected": "previa de campeonato futuro"
+  },
+  "6c4a4b3ab20b": {
+    "date": "2026-12-28",
+    "core": [
+      "estadios",
+      "hockey",
+      "leonas",
+      "nombres",
+      "todas"
+    ],
+    "medal": "oro",
+    "title": "Todas campeonas del mundo, Las Leonas con nombres de Estadios de Hockey - ESPN Argentina",
+    "llm_rejected": "Titular vago sin especificar disciplina ni competencia"
+  },
+  "0de2e50c8595": {
+    "date": "2026-12-28",
+    "core": [
+      "conquisto",
+      "driussi",
+      "hilario",
+      "podio",
+      "pole",
+      "rafaelino",
+      "sport",
+      "subio"
+    ],
+    "medal": "oro",
+    "title": "Orgullo rafaelino: Hilario Driussi conquistó el título argentino y se subió al podio mundial de pole sport - Radio Rafaela"
   }
 }
