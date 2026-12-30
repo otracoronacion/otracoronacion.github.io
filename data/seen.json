@@ -15626,5 +15626,46 @@
     ],
     "medal": "oro",
     "title": "Orgullo rafaelino: Hilario Driussi conquistó el título argentino y se subió al podio mundial de pole sport - Radio Rafaela"
+  },
+  "a357dabe25ed": {
+    "date": "2026-12-28",
+    "core": [
+      "2028",
+      "boxeador",
+      "despide",
+      "nico",
+      "olimpia",
+      "olimpicos",
+      "peralta",
+      "piensa",
+      "plata"
+    ],
+    "medal": "oro",
+    "title": "Campeón mundial y Olimpia de Plata al mejor boxeador argentino: Nico Peralta despide un año histórico y ya piensa en los Juegos Olímpicos de 2028 - Via Libre",
+    "llm_rejected": "Declaración/reacción posterior a un logro, no informa un hecho consumado nuevo"
+  },
+  "5787f460f0ac": {
+    "date": "2026-12-29",
+    "core": [
+      "colapinto",
+      "franco",
+      "hacer",
+      "quiere"
+    ],
+    "medal": "oro",
+    "title": "Franco Colapinto quiere hacer argentino al campeón del mundo - El Litoral",
+    "llm_rejected": "Declaración/intención futura, no es un hecho consumado"
+  },
+  "0374dddcfce1": {
+    "date": "2026-12-29",
+    "core": [
+      "amargo",
+      "braford",
+      "caito",
+      "toro"
+    ],
+    "medal": "oro",
+    "dup_of": "cabdfd1b7593",
+    "title": "“Amargo Caíto”, el toro Braford argentino Campeón del Mundo - El Litoral | Novedades de Corrientes"
   }
 }
