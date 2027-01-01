@@ -15667,5 +15667,32 @@
     "medal": "oro",
     "dup_of": "cabdfd1b7593",
     "title": "“Amargo Caíto”, el toro Braford argentino Campeón del Mundo - El Litoral | Novedades de Corrientes"
+  },
+  "89042a880d67": {
+    "date": "2026-12-29",
+    "core": [
+      "alpino",
+      "baruzzi",
+      "esqui",
+      "farriol",
+      "logro",
+      "resultado"
+    ],
+    "medal": "oro",
+    "title": "Baruzzi Farriol logró el mejor resultado Argentino en una Copa del Mundo de esquí alpino - DeporTV",
+    "llm_rejected": "No especifica podio (1°, 2° o 3°), solo 'mejor resultado'"
+  },
+  "4baee33c0849": {
+    "date": "2026-12-30",
+    "core": [
+      "blitz",
+      "candela",
+      "francisco",
+      "logro",
+      "ubicacion"
+    ],
+    "medal": "oro",
+    "title": "Candela Francisco logró la mejor ubicación argentina en el Mundial de Blitz - Pilar a Diario",
+    "llm_rejected": "No especifica podio (1°, 2° o 3°), solo 'mejor ubicación'"
   }
 }
