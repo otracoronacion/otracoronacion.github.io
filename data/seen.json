@@ -15694,5 +15694,19 @@
     "medal": "oro",
     "title": "Candela Francisco logró la mejor ubicación argentina en el Mundial de Blitz - Pilar a Diario",
     "llm_rejected": "No especifica podio (1°, 2° o 3°), solo 'mejor ubicación'"
+  },
+  "eb3a526682f5": {
+    "date": "2026-12-30",
+    "core": [
+      "enero",
+      "europa",
+      "libres",
+      "quedan",
+      "racing",
+      "tres"
+    ],
+    "medal": "oro",
+    "title": "Tres campeones del mundo y un ex Racing: los argentinos que quedan libres en Europa desde enero - RedBoing",
+    "llm_rejected": "mercado de pases, no informa logro consumado"
   }
 }
